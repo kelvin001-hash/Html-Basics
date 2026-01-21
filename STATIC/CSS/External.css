@@ -1,0 +1,39 @@
+ 
+ body{
+      background-color: aquamarine; 
+      font-family: sans-serif;
+ }    
+ h2{                       
+    color: blue;
+text-align: center;
+ text-decoration: underline;
+ }
+ table{
+    width: 50%;
+    margin:20px auto;
+ }
+ th{
+    / border-width: 2px;
+    border-color:brown
+    border-style: solid;
+    border:Ipx plum solid
+    text align: center;
+    background color:light grey;
+ }
+ td{
+    border: 1px solid blanchedalmond
+ }
+
+P{
+color: aquamarine;
+font-size: larger;
+}
+h1{
+   text-align:center;
+   text-decoration:underline;
+
+}
+h3{
+   color: darkgoldenrod;
+   text-align: center; 
+}

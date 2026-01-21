@@ -1,0 +1,72 @@
+body{
+    background-color: beige;
+    font-family: sans-serif;
+    margin:0
+}
+h1{
+    color: brown;
+}
+#one{
+    color:purple;
+}
+#abc{
+    color: goldenrod;
+    font-size: 18pt;
+}
+.hello{
+    color: aqua;
+}
+.goals{
+    color: deeppink;
+}
+#header{
+    background-color: bisque;
+    text-align: center;
+    padding: 20px;
+    border: 1px solid black
+}
+#content{
+    background-color: darkslateblue;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+}
+.chrome{
+    background-color: burlywood;
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px;
+    border-radius: 15px;
+}
+#hero{
+    text-align: center;
+    height: 250px;
+    background-image: url("../Images/pexels-oskar-gross-1074333632-34192229.jpg");
+    background-size: cover;
+    background-position: center;
+    padding-top: 90px;
+    color: white;
+}
+#nav{
+    background-color: darkgray;
+    padding: 30px;
+}
+#nav ul{
+    list-style: none;
+    text-align: center;
+    padding: 0%;
+}
+#nav ul li{
+    display: inline;
+    margin: 0% 15px;
+}
+#nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+
+}
+#nav ul li a:hover{
+    color: brown;
+    background-color: blue;
+}
