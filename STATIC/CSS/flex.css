@@ -1,0 +1,23 @@
+body{
+    background-color: bisque;
+    font-family: cursive;
+}
+#container{
+    background-color: azure;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+}
+.service{
+    border: 1px solid gold;
+    background-color: maroon;
+    flex: 1;
+}
+@media(max-width:766px){
+    body{
+        background-color: coral;
+    }
+}
+#container{
+    flex-direction: column;
+}
